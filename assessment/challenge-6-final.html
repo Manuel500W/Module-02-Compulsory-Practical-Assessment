@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Website | Frontend Development Portfolio</title>
+  <meta name="description" content="A small website about frontend development with a contact form.">
+</head>
+
+<body>
+  <header>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="home">
+      <h1>My Website</h1>
+      <p>Welcome</p>
+      <img src="me.jpg" alt="Portrait of the website owner" width="200" height="200">
+    </section>
+        <section id="about">
+      <h2>About</h2>
+      <article>
+        <h3>Frontend Development</h3>
+        <p>Frontend development involves building the part of an application users interact with.</p>
+        <p>Things frontend developers learn:</p>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+        </ul>
+      </article>
+    </section>
+    <section id="projects">
+      <h2>Projects</h2>
+      <p>Selected projects will appear here.</p>
+    </section>
+    <section id="contact">
+      <h2>Contact</h2>
+      <form action="mailto:you@example.com" method="post" enctype="text/plain">
+        <fieldset>
+          <legend>Send me a message</legend>
+          <p><label for="name">Name</label><br>
+          <input type="text" id="name" name="name" required autocomplete="name"></p>
+          <p><label for="email">Email</label><br>
+          <input type="email" id="email" name="email" required autocomplete="email"></p>
+          <p><label for="phone">Phone</label><br>
+          <input type="tel" id="phone" name="phone" autocomplete="tel"></p>
+          <p><label for="subject">Subject</label><br>
+          <input type="text" id="subject" name="subject" required></p>
+          <p><label for="message">Message</label><br>
+          <textarea id="message" name="message" rows="6" cols="40" required></textarea></p>
+          <p><button type="submit">Submit</button></p>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p><a href="#home">Back to top</a></p>
+</footer>
+</body>
+</html>
+   
